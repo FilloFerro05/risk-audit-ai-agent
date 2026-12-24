@@ -1,0 +1,15 @@
+# Librerie necessarie per eseguire il notebook in locale
+langchain
+langchain-openai
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-langchain
+sentence-transformers
+gradio
+pandas
+numpy
+plotly
+pydantic
+
+# Per aprire il notebook in locale
+notebook
