@@ -2,7 +2,7 @@
 
 Prototipo in Python di un **agente AI conversazionale** che fa da primo livello di lettura della documentazione finanziaria: **estrae i KPI, rileva anomalie e incoerenze, simula scenari di rischio e risponde alle domande dell'analista citando le fonti**. È costruito con LlamaIndex per l'indicizzazione, LangChain per l'agente, `gpt-4.1-mini` come modello e una dashboard Gradio.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FilloFerro05/agente-ai-audit-rischio/blob/main/src/Progetto_Agente_AI_Gestione_Rischio_e_Audit_Interattivo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1yzv5mGPQ0zftTtDei5rWUy6QwsUoLiuK?usp=sharing)
 
 ---
 
